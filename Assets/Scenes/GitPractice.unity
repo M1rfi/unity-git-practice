@@ -132,7 +132,7 @@ GameObject:
   - component: {fileID: 323990951}
   - component: {fileID: 323990950}
   m_Layer: 0
-  m_Name: Cube
+  m_Name: ConflictCube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
